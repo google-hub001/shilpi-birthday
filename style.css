@@ -36,3 +36,17 @@ body.lights-on{color:#1a2c4d;background:radial-gradient(ellipse at 15% 15%,#fff3
 .lights-on .photo-tile{background:#f4f8ff;border-color:#bdd5f2;color:#36577f}
 .lights-on .photo-hint{color:#637da2}
 @media(max-width:380px){.photo-grid{gap:8px}.photo-tile{padding:5px}.photo-tile img{height:96px}.photo-tile span{font-size:11px}}
+/* Show side flowers on mobile */
+@media (max-width: 600px) {
+  .stage {
+    background: linear-gradient(
+      145deg,
+      #101b37d9,
+      #091329df
+    );
+  }
+
+  .lily {
+    opacity: 0.75;
+  }
+}
